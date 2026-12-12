@@ -1,0 +1,25 @@
+# Python virtual environment
+venv/
+flask_venv/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local secrets and configuration
+.env
+instance/
+
+# Local databases and cache files
+*.sqlite
+*.db
+
+# Files from earlier labs
+flask-rest-lab/
+*.save
+app.py
+myapp*.py
+lab6_app.py
+test_api.py
+Dockerfile
+requirements.txt
