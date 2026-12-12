@@ -1,16 +1,23 @@
 # Flask API with Basic Authentication
 
-A learning project demonstrating a Flask route
-protected by HTTP Basic Authentication.
+## Purpose
+A learning project that protects Flask routes with HTTP Basic
+Authentication and reads credentials from environment variables.
+
+## Endpoints
+- / : welcome message (protected)
+- /records : records as JSON (protected)
+- /status : authentication status (protected)
 
 ## Requirements
 - Python 3
 - Flask
 
-## Run
-Set APP_USERNAME and APP_PASSWORD as environment
-variables, then run:
+## How to run
+1. python3 -m venv venv
+2. source venv/bin/activate
+3. pip install Flask
+4. Set APP_USERNAME and APP_PASSWORD with export
+5. python lab7_app.py
 
-python lab7_app.py
-
-The protected endpoint is /records.
+For testing only. Use HTTPS in a real deployment.
